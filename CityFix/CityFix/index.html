@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CityFix — Entrar</title>
+  <link rel="icon" href="img/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-pagina="login">
+
+  <div id="login">
+    <div class="card">
+      <img src="img/icon.png" alt="CityFix" class="logo-img">
+      <h2 id="login-title">Entrar</h2>
+      <input id="login-email" type="email" placeholder="Email">
+      <input id="login-password" type="password" placeholder="Password">
+      <p id="login-error" class="erro"></p>
+      <p id="login-msg" class="sucesso"></p>
+      <button id="login-btn" onclick="login()">Entrar</button>
+      <button class="link" id="login-toggle" onclick="toggleRegister()">Criar conta nova</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+</html>
